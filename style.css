@@ -1,0 +1,134 @@
+body {
+  background-color: #1a1a1a;
+  margin: 0;
+  color: white;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 10px;
+}
+
+.card {
+  background-color: black;
+  padding: 30px;
+  border-radius: 4px;
+  width: 90%;
+  max-width: 900px;
+}
+
+h3, h4 {
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.input-group {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 12px;
+  color: #ccc;
+  margin-bottom: 5px;
+}
+
+input {
+  background-color: black;
+  border: 1px solid #777;
+  padding: 8px;
+  color: white;
+  border-radius: 2px;
+}
+
+#addUser {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 8px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+#addUser:hover {
+  background-color: #eaeaea;
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: limegreen;
+}
+
+.employee-list {
+  margin-top: 25px;
+}
+
+.employee-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.employee-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #111;
+  padding: 8px 12px;
+  flex: 1;
+  margin-right: 15px;
+}
+
+.employee-info span {
+  margin-right: 15px;
+}
+
+.delete-btn {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.delete-btn:hover {
+  background-color: #ddd;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .form {
+    flex-direction: column;
+  }
+
+  .employee {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .employee span {
+    margin-bottom: 5px;
+  }
+}
